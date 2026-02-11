@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API = axios.create({ baseURL: 'http://127.0.0.1:8000' });
+const API = axios.create({ baseURL: 'https://hrms-lite-7io0.onrender.com' });
 
 export const getEmployees = () => API.get('/employees').then(res => res.data);
 export const addEmployee = (data) => API.post('/employees', data).then(res => res.data);
