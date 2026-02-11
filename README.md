@@ -30,7 +30,7 @@ Mac/Linux: source venv/bin/activate
 
 Install dependencies:
 
-##Bash
+Bash
 pip install -r requirements.txt
 Create a .env file in the backend folder and add your connection string:
 
