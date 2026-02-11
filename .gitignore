@@ -1,0 +1,12 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/.env
+
+# React
+client/node_modules/
+client/dist/
+client/.eslintcache
+
+# General
+.DS_Store
