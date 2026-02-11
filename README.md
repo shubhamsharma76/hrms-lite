@@ -28,19 +28,19 @@ Windows: .\venv\Scripts\activate
 
 Mac/Linux: source venv/bin/activate
 
-###Install dependencies:
+Install dependencies:
 
 ##Bash
 pip install -r requirements.txt
 Create a .env file in the backend folder and add your connection string:
 
-##Code snippet
+Code snippet
 MONGO_URI=your_mongodb_uri_here
-###Start the server:
+Start the server:
 
-##Bash
+Bash
 uvicorn main:app --reload
-###2. Frontend Setup
+2. Frontend Setup
 Navigate to the client folder:
 
 Bash
